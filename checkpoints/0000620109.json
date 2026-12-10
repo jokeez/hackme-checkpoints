@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "chain_id": "hackme-dev-mainnet",
+  "height": 620109,
+  "block_hash": "5e0ec6e5b4743a44387ffc9a09a97936ec8ee938502aad8108998ce8c395859b",
+  "block_timestamp_unix": 1796861396,
+  "state_hash": "abfabdb9e2865a512745ccfa74dc803f7ed334cdce632301349895c59a9f29d5",
+  "accounts": 381,
+  "escrows": 299,
+  "totals": {
+    "econ_order_escrow_units": 920000000,
+    "econ_total_burned_units": 52410950044,
+    "econ_total_minted_units": 6248313000000,
+    "hms_total_burned_units": 0,
+    "hms_total_minted_units": 10500000000000,
+    "sup_total_minted_units": 347362932939
+  },
+  "prev_checkpoint_hash": "9296d9eabe87af2dc3e907881a60dc9842de928a963458508c8c1cf123399fba",
+  "created_unix": 1796861431,
+  "signer_pubkey_ed25519": "9b02a948b238b4b993bc19cbe4f6f7571682b2024d496f4f293f26cb67ef1683",
+  "signer_address": "HMC-dfc143732a1fc3bc",
+  "sig_ed25519": "e474c15481cd44bebcd0061b3d1deb9a938a0edda90c8110bca2c146516054a54cb2d9b13d2e2a09ce59a500b3833891cedcfd9f55dac1de9128e4e2a610b10b"
+}
